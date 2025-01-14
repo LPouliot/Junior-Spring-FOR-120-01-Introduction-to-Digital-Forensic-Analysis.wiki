@@ -1,6 +1,6 @@
 # Books
 
-[[Practical Forensic Imaging eBook](https://research-ebsco-com.cobalt.champlain.edu/c/uomcmi/search/details/gk46jgu27b?db=cat08107a)
+[Practical Forensic Imaging eBook](https://research-ebsco-com.cobalt.champlain.edu/c/uomcmi/search/details/gk46jgu27b?db=cat08107a)
 
 # VMs
 
