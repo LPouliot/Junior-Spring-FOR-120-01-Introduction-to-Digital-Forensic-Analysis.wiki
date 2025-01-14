@@ -8,6 +8,9 @@
 
 ## [Canvas](https://champlain.instructure.com/courses/2409218)
 
+## [Office Hours signup page](https://calendar.app.google/CXxBvGpXVCP8t9rc7)
+
+## Tutors
 
 Tutor Name | Email & Location | Working Hours
 -- | -- | --
