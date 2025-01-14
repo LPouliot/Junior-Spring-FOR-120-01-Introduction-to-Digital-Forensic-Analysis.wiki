@@ -26,7 +26,7 @@ Tutors are available to help you with this course.
 Tutor Name	Email & Location	Working Hours
 Yehuda Bollen
 
-Ireland 117
+Ireland 117 
 
 yehuda.bollen@mymail.champlain.edu
 
