@@ -14,7 +14,7 @@
 
 Tutor Name | Email & Location | Working Hours
 -- | -- | --
-Yehuda Bollen | Ireland 117yehuda.bollen@mymail.champlain.edu | 2pm - 6pmWednesdays
+Yehuda Bollen | Ireland 117 yehuda.bollen@mymail.champlain.edu | 2pm - 6pmWednesdays
 
 <br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
