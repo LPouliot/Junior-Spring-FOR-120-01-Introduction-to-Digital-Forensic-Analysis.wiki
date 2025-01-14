@@ -6,7 +6,7 @@
 
 1. [Transition to Advanced Format 4K Sector Hard Drives](https://www.seagate.com/tech-insights/advanced-format-4k-sector-hard-drives-master-ti/)
 
-2. [Flash memory(https://www.wikiwand.com/en/Flash_memory)
+2. [Flash memory](https://www.wikiwand.com/en/Flash_memory)
 
 3. [Seagate HAMRs out a roadmap for future hard drive recording tech](https://www.theregister.com/2018/11/02/seagate_hamr_roadmap/)
 
