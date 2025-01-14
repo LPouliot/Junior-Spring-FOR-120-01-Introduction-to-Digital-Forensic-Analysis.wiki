@@ -1,5 +1,9 @@
 ## Week 1: Storage Media
 
+This week we will be focusing on getting to know each other and beginning your familiarity in Digital Forensic Analysis.
+We shall discuss hard disk internals, its structure, geometry as well as basic types and speeds.
+We will also study Solid State Drives (SSD)
+
 [Lecture]()
 
 [Lab]()
