@@ -1,6 +1,8 @@
 ## Week 1: Storage Media
 
+[Lecture]()
 
+[Lab]()
 
 ***
 ## Week 2:
