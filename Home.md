@@ -10,6 +10,8 @@
 
 ## [Office Hours signup page](https://calendar.app.google/CXxBvGpXVCP8t9rc7)
 
+## [Useful Resources](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/2Useful-Resources)
+
 ## Tutors
 
 Tutor Name | Email & Location | Working Hours
