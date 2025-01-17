@@ -6,6 +6,10 @@ We will also study Solid State Drives (SSD)
 
 [Lecture](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Lecture-%E2%80%90-01)
 
+[Reading]
+
+[Lab 
+
 ***
 ## Week 2:
 
