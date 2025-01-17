@@ -230,4 +230,153 @@ REVIEW:
 * Sectors can fail
 
 
+File Fragment on HHD:
+* The spindle does not stop, same with the platter 
+* Platter spins clockwise
+* The file system doesn't care about sector order
+* Modify data may not hit the sector exactly by selecting a different sector
+* File fragmentation - when data is separated via different sectors that can be anywhere (different sectors, sides, etc)
+* Hard drives make it easy to get data back, it doesn't really delete data they can override it, It is easy to get data back even after it is deleted months ago
+
+Include Image
+
+
+## SSDs
+
+Short-Term storage that needs to be fast 
+
+Solid State Drives:
+* Different from hard drives
+* They are storage chips mounted to a circuit board
+* SATA and SASS is being used
+
+Advantages over HD:
+* Constant seek time (even for random access)
+* File Fragmentation is not an issue
+* No moving parts, shake all you want
+* * No mechanical failure problems
+* * Fast startup time (no spin-up)
+* * no motor noise
+* Lighter in weight
+* Low power
+
+Problem Areas:
+* The overwriting process is complicated & expensive
+* * read-erase-modify-write cycle
+* cells have limited life/cycles
+* * wear and leveling must be used
+* data recovery issues
+* data carving issues
+* power faults can
+* cause data loss or 
+* worse, a bricked device
+
+SSD Internals:
+* Flash-based storage
+* * NAND flash
+* Controller
+* Green outline - cells 
+* Blue outline - controller
+
+Include images
+
+
+SSD Internals - Data Storage:
+* Data is written in blocks & pages
+** Typical block will be 1MB or larger
+* Mapping to LBA (sectors) is maintained
+* Every block is split up into multiple pages
+* Every page is in 512 bytes in sections
+
+Include Images!
+
+
+Erasing & Write Amplification:
+* Write is fast
+* * But rewrite/overtime involves an additional erasing step
+* * Entire blocks (not pages or sections) must be erased
+* The process is called Amplification
+** The default process
+
+Include images!
+
+
+Optimization Strats:
+* Keep data in sequence as long as there are spare pages in the file
+* Page D is marked as 'stale' or ignored
+* Page F is now holding the new data
+
+Include images!
+
+
+Garbage Collection:
+* F-P is moved to block 300
+* The entire 544 block is marked stale and is now opened for new information after being erased
+
+Include Images!
+
+The TRIM Command:
+* File deletion on the normal HDD
+* * File is marked as deleted in the file system's database
+* * HDD has no clue which sectors are freed up
+* * TRIM marks data blocks as stale
+
+* SDDs need to know this info
+* * Modern OS has support for this command
+> Windows 7+
+>
+> Mac OSX 10.6.8 +
+>
+> Android 4.3 +
+>
+> Linux kernel 2.6.28 +
+
+
+Overprovisioning:
+* Individual memory cells have limited read/write cycles
+* * Few thousand cycles (5,000 - 50,000)
+* Like hard disks
+* * SSDs have extra capacity not accessible by normal users 
+* Unlike hard disks
+* * Approx 10-25% more storage than the stated capacity
+* * Overporvisioned areas are continuously used
+
+* Ware-leveling
+* * when trying to balance waring 
+* * If a cell fails, loses around 15% of all space
+
+* The controller keeps track of failed sectors/cells
+
+Forensics On HDD, SSD:
+
+* Imaging (forensic data copy) issues?
+
+* Access to Deleted files?
+
+* Built-in encryption? 
+
+
+Unpartitioned vs Unallocated partition:
+* Unpartitioned space - The space that is not formatted to hold data, it m a y hold active data but it is not accessible 
+* Unallocated space- Not holding active or any data, it is unallocated
+
+Include Image!
+
+Slack Space:
+* Slack space is anything that is left over in a block that is not being used 
+* * Ex: File 1 is allocated to Blocks 1,2, and 3
+
+Include image!
+
+
+
+
+
+
+
+
+
+
+
+
 
