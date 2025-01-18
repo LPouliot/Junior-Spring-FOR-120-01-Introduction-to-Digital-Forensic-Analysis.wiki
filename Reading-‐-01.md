@@ -1,7 +1,7 @@
 
 ## Interesting Reading
 
-* [Practical Imaging - Ch1 - Storage Media(https://learning-oreilly-com.cobalt.champlain.edu/library/view/practical-forensic-imaging/9781492018049/xhtml/ch01.xhtml)
+* [Practical Imaging - Ch1 - Storage Media](https://learning-oreilly-com.cobalt.champlain.edu/library/view/practical-forensic-imaging/9781492018049/xhtml/ch01.xhtml)
 
 * [YouTube Playlist of HDDs](https://www.youtube.com/watch?v=n6uPALWAyxc&list=PL76kwn4k666aaIsg5rfpU47rc8QBF2QZr&pp=gAQB)
 
