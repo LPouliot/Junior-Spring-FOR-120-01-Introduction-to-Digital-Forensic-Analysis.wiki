@@ -159,7 +159,7 @@ Detach the two VHDs that you have created
 >
 > Initialize Disk
 >
-> RIP
+> RIP (not really they are still there)
 
 
 
