@@ -162,4 +162,7 @@ Detach the two VHDs that you have created
 > RIP (not really they are still there)
 
 
+## Task #5 – Reflect on what you have learned in this lab
+
+In this lab, I learned how to create a new VHD and one with different file systems. I also learned how to drag and drop files, photos, and PDFs into the new VHD systems. The lab also taught me how to detach and attach created VHDs and that they are not deleted when detached. 
 
