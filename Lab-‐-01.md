@@ -54,13 +54,110 @@ Steps:
 
 > Add some files to your VHD: images, documents, and PDFs
 
+> Click downloads from Internet Explorer and drop them into a separate Internet Explorer into the drive below 
+>
+> Click on the storage 
+>
+> Click on the file icon with the up arrow 
+
 ![image](https://github.com/user-attachments/assets/9c007c73-a639-4e32-bc7a-b222855b6b80)
 
+![image](https://github.com/user-attachments/assets/3f0fbad0-202d-41f4-85cc-a80b49dc965f)
 
 
+## Task #2 – Detaching a VHD 
+
+Detach the VHD that you have created in task #1
+
+> Select Disk 
+>
+> Detach VHD 
+>
+> OK
+
+(It Still exits, but to add files it needs to be attached again)
+
+![image](https://github.com/user-attachments/assets/07ad87ca-2c0c-439e-a0be-e199dc664412)
 
 
+## Task #3 – Creating a Virtual Hard Disk (VHD) with two volumes  - Evidence #2
 
+Create a virtual hard disk as follows:
+* The VHD size is 200 MB and call it YourLastName_evidence2
+* Initialize the disk and add a new NTFS volume (100 MB). Call the volume as follows: YourLastName_volume1
+* Add a second volume with a FAT32 file system. Call the volume as follows: YourLastName_volume2
+* Add different files to your two volumes images, documents, and PDFs
+
+
+Steps:
+> 
+> Create and format hard disk partitions
+>
+> Action
+>
+> Create VHD 
+
+![image](https://github.com/user-attachments/assets/24a0b4ee-a4de-49b1-9a0d-790cf43176de)
+
+> Click Disk 
+>
+> Right Click 
+>
+> Initialize Disk
+
+![image](https://github.com/user-attachments/assets/6c8bacc3-ee04-400f-8f45-f548e2cfa5cd)
+
+> Specifying volume size 
+
+![image](https://github.com/user-attachments/assets/f08eac0b-8b24-4f84-bc0f-ffd1e4291d92)
+
+> Changing disk name and format 
+
+![image](https://github.com/user-attachments/assets/16a250b0-1301-426a-af6e-2e2f30d2563b)
+
+> New Simple Volume 
+>
+> Changing disk name and format 
+
+![image](https://github.com/user-attachments/assets/34e931e5-f6b6-4dc9-8476-7fd8e45b0f10)
+
+> Now there are two disks, one with NTFS and the other with FAT32
+
+![image](https://github.com/user-attachments/assets/d37407df-eadd-4d84-bbd4-6d42651fda13)
+
+> Drag and drop new files into both E and F storages 
+>
+> Click on the storage 
+>
+> Click on the file icon with the up arrow 
+
+![image](https://github.com/user-attachments/assets/668cf8f4-ee6a-4c87-9828-13f0b886b5bf)
+
+![image](https://github.com/user-attachments/assets/12f5819b-9cbb-44bd-a5f5-74ba3949dd33)
+
+
+## Task #4 – Attach a VHD
+
+Attach the VHD that you have created in task #1
+
+> Action 
+>
+> Attach VHD
+
+![image](https://github.com/user-attachments/assets/c720e9f0-5097-441d-9b05-f331def1620c)
+
+How many disks are in your system?
+* There are now three disks, Disk 1 which has storage D, Disk 2 which has storage G, and lastly Disk 3, which has storage E and F. 
+
+Detach the two VHDs that you have created
+
+> Click Disk 
+>
+> Right Click 
+>
+> Initialize Disk
+>
+> RIP
 
 
 
