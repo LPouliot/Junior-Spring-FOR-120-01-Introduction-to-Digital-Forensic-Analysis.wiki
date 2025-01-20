@@ -149,7 +149,7 @@ Attach the VHD that you have created in task #1
 ![image](https://github.com/user-attachments/assets/c720e9f0-5097-441d-9b05-f331def1620c)
 
 How many disks are in your system?
-* There are now three disks, Disk 1 which has storage D, Disk 2 which has storage G, and lastly Disk 3, which has storage E and F. 
+* There are now fours disks, Disk 0 which as storage C, Disk 1 which has storage D, Disk 2 which has storage G, and lastly Disk 3, which has storage E and F. 
 
 Detach the two VHDs that you have created
 
