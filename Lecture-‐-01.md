@@ -238,7 +238,7 @@ File Fragment on HHD:
 * File fragmentation - when data is separated via different sectors that can be anywhere (different sectors, sides, etc)
 * Hard drives make it easy to get data back, it doesn't really delete data they can override it, It is easy to get data back even after it is deleted months ago
 
-Include Image
+![image](https://github.com/user-attachments/assets/be3f6513-936e-49f1-83bf-283834091a7d)
 
 
 ## SSDs
@@ -278,7 +278,10 @@ SSD Internals:
 * Green outline - cells 
 * Blue outline - controller
 
-Include images
+![image](https://github.com/user-attachments/assets/8e0313b5-f7f7-42f5-8907-a41a1aba2a46)
+
+![image](https://github.com/user-attachments/assets/1898ffc7-cc03-4dc3-a8a9-4cce294ba4a2)
+
 
 
 SSD Internals - Data Storage:
@@ -288,7 +291,7 @@ SSD Internals - Data Storage:
 * Every block is split up into multiple pages
 * Every page is in 512 bytes in sections
 
-Include Images!
+![image](https://github.com/user-attachments/assets/5981c917-638f-4acb-ac62-b74f19b42cd4)
 
 
 Erasing & Write Amplification:
@@ -298,7 +301,7 @@ Erasing & Write Amplification:
 * The process is called Amplification
 ** The default process
 
-Include images!
+![image](https://github.com/user-attachments/assets/8c1acf88-765d-4b1e-a047-a108f0a01fcd)
 
 
 Optimization Strats:
@@ -306,14 +309,15 @@ Optimization Strats:
 * Page D is marked as 'stale' or ignored
 * Page F is now holding the new data
 
-Include images!
+![image](https://github.com/user-attachments/assets/ea30a3df-5675-4163-b3ce-7a6d2d9a84dd)
 
 
 Garbage Collection:
 * F-P is moved to block 300
 * The entire 544 block is marked stale and is now opened for new information after being erased
 
-Include Images!
+![image](https://github.com/user-attachments/assets/2d6f8d33-6972-4b60-8189-ef8f810ecea8)
+
 
 The TRIM Command:
 * File deletion on the normal HDD
@@ -360,13 +364,15 @@ Unpartitioned vs Unallocated partition:
 * Unpartitioned space - The space that is not formatted to hold data, it m a y hold active data but it is not accessible 
 * Unallocated space- Not holding active or any data, it is unallocated
 
-Include Image!
+![image](https://github.com/user-attachments/assets/206bce3d-7c24-4b5c-9d0f-4f66eb8e85e1)
+
 
 Slack Space:
 * Slack space is anything that is left over in a block that is not being used 
 * * Ex: File 1 is allocated to Blocks 1,2, and 3
 
-Include image!
+![image](https://github.com/user-attachments/assets/c9450d5b-f34e-4446-aade-f35ccbd15674)
+
 
 
 
