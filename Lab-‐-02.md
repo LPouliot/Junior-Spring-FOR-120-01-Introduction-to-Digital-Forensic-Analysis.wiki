@@ -21,8 +21,36 @@ FTK Imager
 
 Attach the VHD files that were created in the previous lab
 
-> 
+> Open Create and format hard disk portions 
+>
+> Action
+>
+> Attach VHD
 
+![image](https://github.com/user-attachments/assets/35b15b71-57fb-49fa-9758-3fe284c4c816)
+
+
+## Task #2 – Acquire a dd image
+
+* Please read all steps before starting the acquisition
+
+* Use the FTK imager to create a dd forensic image from evidence #1 VHD.
+
+* What are the available options that you can apply to a dd image?
+
+* Make sure to submit the verification of the imaging, which means that the acquisition was done successfully without errors.
+* Create another dd image from the evidence #1 VHD.
+
+
+
+
+## Task #3 – Acquire an E01 image
+
+* Please read all five steps before starting the acquisition
+* Use the FTK imager to create an E01 forensic image from the FAT32 volume on evidence #2 VHD.
+* What are the available options that you can apply to an E01 image before the acquisition?
+* Use compression (recommend level 1)
+* Make sure to submit the verification of the imaging, which means that the acquisition was done successfully without errors.
 
 
 
