@@ -8,13 +8,22 @@ We will also study Solid State Drives (SSD)
 
 [Reading](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Reading-%E2%80%90-01)
 
-[Lab - 01](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Lab-%E2%80%90-01)
+[Lab](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Lab-%E2%80%90-01)
 
-[Assignment - 01](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Assignment-%E2%80%90-01)
+[Assignment](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Assignment-%E2%80%90-01)
 
 ***
-## Week 2:
+## Week 2: Image Formats & Evidence Acquisition
 
+This module will cover Forensic Image Formats, Acquisition and its types, Image Mounting, and finally will talk about Write-Blockers.
+
+[Lecture]()
+
+[Reading]()
+
+[Lab]()
+
+[Assignment]()
 
 
 ***
