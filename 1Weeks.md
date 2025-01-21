@@ -12,7 +12,6 @@ We will also study Solid State Drives (SSD)
 
 [Assignment](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Assignment-%E2%80%90-01)
 
-[Lab Example]()
 
 ***
 ## Week 2: Image Formats & Evidence Acquisition
