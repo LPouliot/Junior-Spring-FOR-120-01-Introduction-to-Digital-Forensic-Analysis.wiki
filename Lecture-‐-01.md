@@ -367,6 +367,9 @@ Unpartitioned vs Unallocated partition:
 ![image](https://github.com/user-attachments/assets/206bce3d-7c24-4b5c-9d0f-4f66eb8e85e1)
 
 
+![image](https://github.com/user-attachments/assets/234d2675-332e-4452-878b-9af7c7c44add)
+
+
 Slack Space:
 * Slack space is anything that is left over in a block that is not being used 
 * * Ex: File 1 is allocated to Blocks 1,2, and 3
