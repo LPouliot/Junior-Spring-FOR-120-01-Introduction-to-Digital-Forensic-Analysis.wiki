@@ -47,8 +47,8 @@ Metadata contains timestamps, and they never match
 ## Verification 
 
 E01 vs dd:
-does not come integrated into dd, should exactly match the source 
-E01 does not match 
+* does not come integrated into dd, should exactly match the source 
+* E01 does not match, the metadata will not match, evidence must be isolated to compare hashes 
 
 
 ## FTK SMART
