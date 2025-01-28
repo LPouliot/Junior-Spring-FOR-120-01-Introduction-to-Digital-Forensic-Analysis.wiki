@@ -30,7 +30,9 @@ This module will cover Forensic Image Formats, Acquisition and its types, Image 
 
 
 ***
-## Week 3:
+## Week 3: Image Formats & Evidence Acquisition (continuation)
+
+This module will cover Forensic Image Formats, Acquisition and its types, Image Mounting, and finally will talk about Write-Blockers.
 
 [Lecture](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Lecture-%E2%80%90-03)
 
