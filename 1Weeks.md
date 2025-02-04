@@ -47,7 +47,9 @@ This module will cover Forensic Image Formats, Acquisition and its types, Image 
 ***
 ## Week 4:
 
+[Lecture]()
 
+[Lab]()
 
 ***
 ## Week 5:
