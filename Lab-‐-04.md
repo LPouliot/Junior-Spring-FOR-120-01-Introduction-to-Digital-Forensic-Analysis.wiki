@@ -31,12 +31,12 @@ Mount the physical E01 image you created in Lab 2.2 in read-only mode.
 
 
 Check the image contents using File Explorer. Under which letter was the image mounted?
-* Letter E is the letter where the image is mounted (The E Drive) 
+* Letter E is the letter where the image is mounted, meaning the E Drive. This is the next available drive for the image to be mounted to.  
 
 ![image](https://github.com/user-attachments/assets/a8f42683-0403-4b8d-9eae-c4a0d1affe47)
 
 Can you create a new folder inside the mounted image? Why?
-* It is read-only, you cannot make a new file, the option to is greyed out
+* It is read-only, you cannot make a new file, the option to is greyed out. This is because of the Mount Method type chosen, which was Block Device / Read Only, so no chances to the image will be made and nothing can be added.
 
 What are the other available mount _types_ in FTK Imager, and what is the difference between them?
 * Explain!
