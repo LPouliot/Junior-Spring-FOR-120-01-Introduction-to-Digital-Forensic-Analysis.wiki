@@ -61,7 +61,7 @@ This module will cover Forensic Image Formats, Acquisition and its types, Image 
 
 [Lab 1](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Lab-%E2%80%90-04)
 
-[Lab 2]
+[Lab 2](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Lab-%E2%80%90-04.1)
 
 ***
 ## Week 5:
