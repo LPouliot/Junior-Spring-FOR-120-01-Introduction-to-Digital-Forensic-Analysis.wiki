@@ -68,7 +68,13 @@ This module will cover Forensic Image Formats, Acquisition and its types, Image 
 
 This module will cover Forensic Image Formats, Acquisition and its types, Image Mounting, and finally will talk about Write-Blockers.
 
+[Reading 1](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Lecture-%E2%80%90-02)
+
+[Reading 2](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Lecture-%E2%80%90-02.1)
+
 [Lab 1]()
+
+[Lab 2]()
 
 
 ***
