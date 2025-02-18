@@ -78,9 +78,9 @@ This module will cover Forensic Image Formats, Acquisition and its types, Image 
 
 
 ***
-## Week 6:
+## Week 6: Midterm Prep!
 
-
+[Midterm Studyguide]()
 
 ***
 ## Week 7:
