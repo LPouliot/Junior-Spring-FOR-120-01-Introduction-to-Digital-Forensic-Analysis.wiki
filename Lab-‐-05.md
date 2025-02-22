@@ -19,8 +19,6 @@ To finish the investigation, you need to perform the following:
 1. Attach the [VHD file](https://drive.google.com/file/d/1uXYGrgzNyHdQ3rBd5VlBXjUn9_nbLS21/view) as read-only, since this is the evidence drive
 * * Create a dd image copy of the disk, with fragments of 50 MB
 
-
-
 * * Acquire a physical image of the drive
 
 
