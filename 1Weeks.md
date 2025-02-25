@@ -83,9 +83,9 @@ This module will cover Forensic Image Formats, Acquisition and its types, Image 
 [Midterm Studyguide](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Midterm-Studyguide)
 
 ***
-## Week 7:
+## Week 7: Midterms
 
-
+[Extra Credit]
 
 ***
 ## Week 8:
