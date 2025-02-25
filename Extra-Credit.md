@@ -2,7 +2,7 @@
 
 ## There are two parts to this assignment-
 
-Research the latest SSD drives available in the market today (not a future product), pick out the best top two you would buy and list its FULL technical specifications. If you can't find the full tech specs on the site (eg: amazon or newegg), then go to the manufacturers site to get it. Price does not matter, today you are a millionaire and need an excuse to spend that money!
+Research the latest SSD drives available in the market today (not a future product), pick out the best **top two** you would buy and list its FULL technical specifications. If you can't find the full tech specs on the site (eg: amazon or newegg), then go to the manufacturers site to get it. Price does not matter, today you are a millionaire and need an excuse to spend that money!
 
 ***
 
