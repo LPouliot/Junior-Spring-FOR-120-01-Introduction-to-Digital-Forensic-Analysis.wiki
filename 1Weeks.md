@@ -88,9 +88,11 @@ This module will cover Forensic Image Formats, Acquisition and its types, Image 
 [Extra Credit](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Extra-Credit)
 
 ***
-## Week 8:
+## Week 8: Digital Forensic Analysis Tools: Oxygen, Autopsy & AXIOM
 
+In this module, we will learn how to use various forensic tools and perform digital forensic investigations using them.
 
+[Reading]()
 
 ***
 ## Week 9:
