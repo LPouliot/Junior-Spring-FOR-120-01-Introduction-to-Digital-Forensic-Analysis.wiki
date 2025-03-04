@@ -92,7 +92,12 @@ This module will cover Forensic Image Formats, Acquisition and its types, Image 
 
 In this module, we will learn how to use various forensic tools and perform digital forensic investigations using them.
 
-[Reading]()
+[Reading](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Reading-%E2%80%90-02)
+
+[Lecture]
+
+[Lab 1]
+
 
 ***
 ## Week 9:
