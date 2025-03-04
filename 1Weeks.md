@@ -94,9 +94,7 @@ In this module, we will learn how to use various forensic tools and perform digi
 
 [Reading](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Reading-%E2%80%90-02)
 
-[Tools Help]()
-
-[Lecture]
+[Tools Help](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Tools-Help)
 
 [Lab 1]
 
