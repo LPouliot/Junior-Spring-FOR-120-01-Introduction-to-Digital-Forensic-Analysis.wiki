@@ -28,5 +28,5 @@ To log in to your machines in Forensic labs from outside the college network:
 
 [FTK Imager User Guide](https://d1kpmuwb7gvu1i.cloudfront.net/Imager/4_7_1/FTKImager_UserGuide.pdf)
 
-
+[GCK'S FILE SIGNATURES TABLE](https://www.garykessler.net/library/file_sigs.html)
 
