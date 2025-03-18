@@ -108,8 +108,13 @@ AXIOM Examine
 
 ***
 
+## BASIC EVIDENCE INFORMATION
 
+Please answer the following questions about the disk images:
 
+For Oxygen, check the source file(s) for any partition information, but use FTK Imager for questions 1, 3, and 7.
+
+**[1] What is the evidence number of this investigation? For AXIOM and Oxygen, use FTK Imager to answer this question.**
 
 
 
