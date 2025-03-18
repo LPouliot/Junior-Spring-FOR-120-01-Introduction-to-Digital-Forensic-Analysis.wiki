@@ -54,9 +54,42 @@ If the item being described is an email, provide full email metadata like To, Fr
 
 ### INCLUDE SCREENSHOTS!!!
 
+***
+
+## List of requirements 
+
+You must list the file and/or forensic artifacts where you got your answers along with information about those files (metadata) such as dates & times, file size, location, etc. that will fully describe it. 
+* It is also a good idea to instead include a table if listing more than one piece of metadata
+
+Explain how you found this information. 
+
+The information should be precise and there must be enough information so that your work can be reproduced by another expert
 
 
 
+
+
+## Create a Case in Magnet AXIOM
+
+Select “Create New Case”.
+
+Enter the case details
+
+Case number: Simple Investigation
+
+File paths for case files and acquired evidence: personal folder location on D drive if applicable
+
+![image](https://github.com/user-attachments/assets/3f0c5af8-862b-467e-8947-c30c1c93644d)
+
+Select the forensic image as the evidence source 
+
+> (Computer > Windows > Load Evidence > Image).
+
+![image](https://github.com/user-attachments/assets/86cb7e3b-30a8-47dd-8f65-60656e6c629d)
+
+![image](https://github.com/user-attachments/assets/97eb5c9b-25dd-491b-a9eb-e9317bd854fe)
+
+![image](https://github.com/user-attachments/assets/2810340b-231e-4aed-b372-9a987369eb3d)
 
 
 
