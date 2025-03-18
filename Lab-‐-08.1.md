@@ -65,9 +65,14 @@ Explain how you found this information.
 
 The information should be precise and there must be enough information so that your work can be reproduced by another expert
 
+For example:
+> 
+> A keyword search for the term ‘marijuana’ revealed 5 hits, one of which was the document – ‘Your friendly neighborhood plumber.docx’. The document was located in the folder C:\users\john\Desktop and was 4235 KB in size.
+> 
+> (Include a table if listing more than one piece of metadata and screenshots) 
 
 
-
+***
 
 ## Create a Case in Magnet AXIOM
 
@@ -90,6 +95,18 @@ Select the forensic image as the evidence source
 ![image](https://github.com/user-attachments/assets/97eb5c9b-25dd-491b-a9eb-e9317bd854fe)
 
 ![image](https://github.com/user-attachments/assets/2810340b-231e-4aed-b372-9a987369eb3d)
+
+The Search is complete 
+
+![image](https://github.com/user-attachments/assets/b93d78d1-11f0-47bf-9bf0-9cc7a67fa95f)
+
+![image](https://github.com/user-attachments/assets/9f86b9eb-f436-40a0-a04a-f6eb4de8a3c0)
+
+AXIOM Examine 
+
+![image](https://github.com/user-attachments/assets/9151288b-acd4-4225-a495-f1ff6f7489c3)
+
+***
 
 
 
