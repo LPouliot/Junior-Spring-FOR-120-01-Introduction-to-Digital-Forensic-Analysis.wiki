@@ -199,6 +199,7 @@ Open the portable case and take a screenshot of all of the artifacts available.
 Comparing the original case to the portable case, what artifacts are available/unavailable, are there any features that cannot be used, etc?
 * Only five selected pieces of information and files were bookmarked, which meant I could only see those artifacts of data, no other data that could be found in the original case. There are also only raw evidence sources, so no access to full disk images, unallocated, or unpartitioned space. Portable cases do not have access to timeline or visualization tools for logs, as well as application history unless specifically bookmarked. File carving, keyword searches, and hash analysis are also unavailable in portable cases. 
 
+***
 
 ### Task #4 – Reflect on what you have learned in this lab
 
