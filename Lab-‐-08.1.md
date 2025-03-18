@@ -15,7 +15,7 @@ Please analyze the provided image and answer the following questions. _Please in
 
 *** 
 
-## When providing answers to questions:
+## When providing answers to questions
 
 > You must list the file and/or forensic artifacts where you got your answers along with information about those files (metadata) such as dates & times, file size, location, etc. that will fully describe it. 
 >
