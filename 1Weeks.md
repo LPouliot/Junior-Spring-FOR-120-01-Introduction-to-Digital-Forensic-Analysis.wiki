@@ -100,6 +100,8 @@ In this module, we will learn how to use various forensic tools and perform digi
 
 [Lab 2](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Lab-%E2%80%90-08.1)
 
+[Report](https://docs.google.com/document/d/1PlTRBUxheivcKh43Ylxh6eTs7RW7tJfE/edit)
+
 
 ***
 ## Week 9: Digital Forensic Analysis Tools: Oxygen
@@ -110,6 +112,8 @@ In this module, we will learn how to use various forensic tools and perform digi
 
 [Tools Help](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Tools-Help)
 
+[Report](https://docs.google.com/document/d/1Sd6vWSbPSypZW0DgeffOzo44iLs8nqqn/edit)
+
 
 ***
 ## Week 10: Digital Forensic Analysis Tools: Autopsy
@@ -119,6 +123,10 @@ In this module, we will learn how to use various forensic tools and perform digi
 [Reading](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Reading-%E2%80%90-02)
 
 [Tools Help](https://github.com/LPouliot/Junior-Spring-FOR-120-01-Introduction-to-Digital-Forensic-Analysis/wiki/Tools-Help)
+
+[Report](https://docs.google.com/document/d/1Fa6oLEvHGlGepkhhfKG-9YIIVcg4UCoG/edit)
+
+[Report - Internal Investigation]()
 
 ***
 ## Week 11:
