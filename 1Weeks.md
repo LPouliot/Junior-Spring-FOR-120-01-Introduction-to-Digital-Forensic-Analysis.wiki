@@ -126,13 +126,16 @@ In this module, we will learn how to use various forensic tools and perform digi
 
 [Report](https://docs.google.com/document/d/1Fa6oLEvHGlGepkhhfKG-9YIIVcg4UCoG/edit)
 
-[Report - Internal Investigation]()
+[Report - Internal Investigation](https://docs.google.com/document/d/1pGUfxYv8kHWNTyGK6Nk3l-ZBks9FLE5j/edit)
 
 ***
-## Week 11:
+## Week 11: Digital Forensic Analysis Challenges
 
+In this module, we will practice using various forensic tools in different situations you may encounter while performing digital forensics services.
 
+[Encrypted Evidence Report]
 
+[Browser Forensics Report]
 ***
 ## Week 12:
 
